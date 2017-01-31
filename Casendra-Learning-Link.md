@@ -1,0 +1,1 @@
+https://academy.datastax.com/resources/brief-introduction-apache-cassandra
