@@ -1,1 +1,9 @@
 Welcome to the DataBase_Architecture wiki!
+
+I would say the writes in Cassandra are More efficient then reads.
+Cassandra writes all the incoming data into a memory table structure called Memtable. From Memtable it is flushed into disc the structure in disc is called as SSTable.
+Both Memtable and SSTable belong to a ColumnFamily as when you write data you will be writing data belonging to a column family.
+
+Note that there will be only 1 Active Memtable in memory per column family , there can be multiple SSTables in disc until compaction happens.
+
+Reads in Cassandra happens through Memtable if the Value is present in Memory else it will read though ALL SSTables and give you the latest value. When i say read through all SSTables , it does scan all the SSTables it has a Bloom Filter which acts as an Index
