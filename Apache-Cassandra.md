@@ -10,5 +10,5 @@ Reads in Cassandra happens through Memtable if the Value is present in Memory el
 http://www.ebaytechblog.com/2012/07/16/cassandra-data-modeling-best-practices-part-1/
 http://www.datastax.com/dev/blog/the-most-important-thing-to-know-in-cassandra-data-modeling-the-primary-key
 http://martin-ouellet.blogspot.in/2015/01/cassandra-data-modelling.html
-
+https://opencredo.com/spring-data-cassandra-overview/
 http://docs.datastax.com/en/archived/cassandra/1.1/docs/#about-ordered-partitioners
