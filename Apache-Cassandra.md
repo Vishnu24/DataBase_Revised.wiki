@@ -12,3 +12,4 @@ http://www.datastax.com/dev/blog/the-most-important-thing-to-know-in-cassandra-d
 http://martin-ouellet.blogspot.in/2015/01/cassandra-data-modelling.html
 https://opencredo.com/spring-data-cassandra-overview/
 http://docs.datastax.com/en/archived/cassandra/1.1/docs/#about-ordered-partitioners
+http://myjourneyonjava.blogspot.in/2015/08/restful-api-using-spring-boot-and.html
