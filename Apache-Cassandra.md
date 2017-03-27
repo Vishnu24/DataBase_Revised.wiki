@@ -7,3 +7,6 @@ Both Memtable and SSTable belong to a ColumnFamily as when you write data you wi
 Note that there will be only 1 Active Memtable in memory per column family , there can be multiple SSTables in disc until compaction happens.
 
 Reads in Cassandra happens through Memtable if the Value is present in Memory else it will read though ALL SSTables and give you the latest value. When i say read through all SSTables , it does scan all the SSTables it has a Bloom Filter which acts as an Index
+http://www.ebaytechblog.com/2012/07/16/cassandra-data-modeling-best-practices-part-1/
+http://www.datastax.com/dev/blog/the-most-important-thing-to-know-in-cassandra-data-modeling-the-primary-key
+http://martin-ouellet.blogspot.in/2015/01/cassandra-data-modelling.html
