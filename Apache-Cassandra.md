@@ -13,3 +13,7 @@ http://martin-ouellet.blogspot.in/2015/01/cassandra-data-modelling.html
 https://opencredo.com/spring-data-cassandra-overview/
 http://docs.datastax.com/en/archived/cassandra/1.1/docs/#about-ordered-partitioners
 http://myjourneyonjava.blogspot.in/2015/08/restful-api-using-spring-boot-and.html
+http://docs.spring.io/spring-data/cassandra/docs/1.1.0.M1/reference/htmlsingle/
+http://docs.spring.io/spring-data/cassandra/docs/current/reference/html/
+https://github.com/relops/cqlc/blob/master/cqlc/cqlc_test.go#L298
+https://github.com/spring-projects/spring-data-cassandra/blob/master/spring-data-cassandra/src/main/java/org/springframework/data/cassandra/core/CassandraTemplate.java
