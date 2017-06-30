@@ -17,3 +17,9 @@ http://docs.spring.io/spring-data/cassandra/docs/1.1.0.M1/reference/htmlsingle/
 http://docs.spring.io/spring-data/cassandra/docs/current/reference/html/
 https://github.com/relops/cqlc/blob/master/cqlc/cqlc_test.go#L298
 https://github.com/spring-projects/spring-data-cassandra/blob/master/spring-data-cassandra/src/main/java/org/springframework/data/cassandra/core/CassandraTemplate.java
+
+
+Cassandra Performance Tuning
+https://www.packtpub.com/mapt/book/big_data_and_business_intelligence/9781849515122/4/ch04lvl1sec63/saving-memory-on-64-bit-architectures-with-compressed-pointers
+
+https://community.hortonworks.com/questions/31827/what-to-do-for-performance-tuning-of-cassandra-dat.html
