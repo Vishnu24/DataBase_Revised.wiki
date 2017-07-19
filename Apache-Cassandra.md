@@ -23,3 +23,10 @@ Cassandra Performance Tuning
 https://www.packtpub.com/mapt/book/big_data_and_business_intelligence/9781849515122/4/ch04lvl1sec63/saving-memory-on-64-bit-architectures-with-compressed-pointers
 
 https://community.hortonworks.com/questions/31827/what-to-do-for-performance-tuning-of-cassandra-dat.html
+
+
+Net Flix Architecture
+https://medium.com/netflix-techblog/introducing-dynomite-making-non-distributed-databases-distributed-c7bce3d89404
+
+Casendra polling
+http://docs.datastax.com/en/developer/java-driver/2.0/features/pooling/
