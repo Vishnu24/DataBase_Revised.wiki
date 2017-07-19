@@ -30,3 +30,7 @@ https://medium.com/netflix-techblog/introducing-dynomite-making-non-distributed-
 
 Casendra polling
 http://docs.datastax.com/en/developer/java-driver/2.0/features/pooling/
+
+http://www.beyondthelines.net/databases/the-cassandra-java-driver/
+
+https://stackoverflow.com/questions/27667228/async-writes-seem-to-be-broken-in-cassandra
